@@ -117,5 +117,4 @@ python3 task5.py
 Produces:
 - `task5_speedup_vs_threads.png` — speedup vs. number of worker processes
 
-## Notes
 
