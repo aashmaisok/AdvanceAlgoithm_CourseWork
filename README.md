@@ -119,5 +119,3 @@ Produces:
 
 ## Notes
 
-- All scripts use `matplotlib.use("Agg")` where needed so they run
-  headlessly (no display required) and save plots directly to disk.
