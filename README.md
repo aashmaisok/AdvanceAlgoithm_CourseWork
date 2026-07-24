@@ -1,4 +1,4 @@
-# Advanced Algorithms Coursework
+# Advanced Algorithms Coursework(ST5003CEM)
 
 Five self-contained Python scripts covering data structures, graph
 algorithms, algorithmic problem-solving strategies, NP-hard heuristics,
